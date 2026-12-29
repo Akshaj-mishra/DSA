@@ -56,14 +56,6 @@ https://portfolio-blush-two-2x6ayq5lce.vercel.app/
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Akshaj-mishra&show_icons=true&theme=tokyonight" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshaj-mishra&layout=compact&theme=tokyonight" />
-</p>
-
----
 
 ## 🔥 GitHub Streak
 
